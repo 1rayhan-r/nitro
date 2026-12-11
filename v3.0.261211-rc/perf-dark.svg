@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="376" viewBox="0 0 960 376" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" role="img" aria-label="Nitro v3.0.261211-rc performance compared to v3.0.261103-rc">
+<text x="32" y="36" font-size="20" font-weight="700" fill="#f0f6fc">Faster in v3.0.261211-rc</text>
+<text x="831.4" y="35" font-size="12" fill="#9198a1">v3.0.261211-rc</text>
+<rect x="815.4" y="26" width="10" height="10" rx="2" fill="#338ced"/>
+<text x="698.8" y="35" font-size="12" fill="#9198a1">v3.0.261103-rc</text>
+<rect x="682.8" y="26" width="10" height="10" rx="2" fill="#4a525c"/>
+<line x1="32" y1="52" x2="928" y2="52" stroke="#3d444d" stroke-width="1"/>
+<text x="32" y="74" font-size="15" font-weight="600" fill="#f0f6fc">Requests per second<tspan dx="8" font-weight="400" fill="#9198a1" font-size="13">· higher is better</tspan></text>
+<text x="32" y="104" font-size="13" fill="#9198a1">POST 16 KB body</text>
+<path d="M32.0,112.0 h56.2 a4,4 0 0 1 4,4 v1.0 a4,4 0 0 1 -4,4 h-56.2 z" fill="#4a525c"/>
+<text x="98.2" y="120.0" font-size="11" fill="#9198a1" font-variant-numeric="tabular-nums">6.6k</text>
+<path d="M32.0,123.0 h166.5 a4,4 0 0 1 4,4 v1.0 a4,4 0 0 1 -4,4 h-166.5 z" fill="#338ced"/>
+<text x="208.5" y="131.0" font-size="11" fill="#f0f6fc" font-variant-numeric="tabular-nums">18.8k</text>
+<text x="452.0" y="127.0" text-anchor="end" font-size="17" font-weight="600" fill="#f0f6fc" font-variant-numeric="tabular-nums">2.8×</text>
+<text x="32" y="154" font-size="13" fill="#9198a1">API route + routed middleware</text>
+<path d="M32.0,162.0 h212.0 a4,4 0 0 1 4,4 v1.0 a4,4 0 0 1 -4,4 h-212.0 z" fill="#4a525c"/>
+<text x="254.0" y="170.0" font-size="11" fill="#9198a1" font-variant-numeric="tabular-nums">23.8k</text>
+<path d="M32.0,173.0 h262.7 a4,4 0 0 1 4,4 v1.0 a4,4 0 0 1 -4,4 h-262.7 z" fill="#338ced"/>
+<text x="304.7" y="181.0" font-size="11" fill="#f0f6fc" font-variant-numeric="tabular-nums">29.4k</text>
+<text x="452.0" y="177.0" text-anchor="end" font-size="17" font-weight="600" fill="#f0f6fc" font-variant-numeric="tabular-nums">+23%</text>
+<text x="32" y="204" font-size="13" fill="#9198a1">API route</text>
+<path d="M32.0,212.0 h232.1 a4,4 0 0 1 4,4 v1.0 a4,4 0 0 1 -4,4 h-232.1 z" fill="#4a525c"/>
+<text x="274.1" y="220.0" font-size="11" fill="#9198a1" font-variant-numeric="tabular-nums">26.0k</text>
+<path d="M32.0,223.0 h267.3 a4,4 0 0 1 4,4 v1.0 a4,4 0 0 1 -4,4 h-267.3 z" fill="#338ced"/>
+<text x="309.3" y="231.0" font-size="11" fill="#f0f6fc" font-variant-numeric="tabular-nums">29.9k</text>
+<text x="452.0" y="227.0" text-anchor="end" font-size="17" font-weight="600" fill="#f0f6fc" font-variant-numeric="tabular-nums">+15%</text>
+<text x="32" y="254" font-size="13" fill="#9198a1">Static asset (brotli)</text>
+<path d="M32.0,262.0 h93.9 a4,4 0 0 1 4,4 v1.0 a4,4 0 0 1 -4,4 h-93.9 z" fill="#4a525c"/>
+<text x="135.9" y="270.0" font-size="11" fill="#9198a1" font-variant-numeric="tabular-nums">10.8k</text>
+<path d="M32.0,273.0 h105.4 a4,4 0 0 1 4,4 v1.0 a4,4 0 0 1 -4,4 h-105.4 z" fill="#338ced"/>
+<text x="147.4" y="281.0" font-size="11" fill="#f0f6fc" font-variant-numeric="tabular-nums">12.1k</text>
+<text x="452.0" y="277.0" text-anchor="end" font-size="17" font-weight="600" fill="#f0f6fc" font-variant-numeric="tabular-nums">+12%</text>
+<text x="32" y="304" font-size="13" fill="#9198a1">404</text>
+<path d="M32.0,312.0 h137.5 a4,4 0 0 1 4,4 v1.0 a4,4 0 0 1 -4,4 h-137.5 z" fill="#4a525c"/>
+<text x="179.5" y="320.0" font-size="11" fill="#9198a1" font-variant-numeric="tabular-nums">15.6k</text>
+<path d="M32.0,323.0 h151.3 a4,4 0 0 1 4,4 v1.0 a4,4 0 0 1 -4,4 h-151.3 z" fill="#338ced"/>
+<text x="193.3" y="331.0" font-size="11" fill="#f0f6fc" font-variant-numeric="tabular-nums">17.1k</text>
+<text x="452.0" y="327.0" text-anchor="end" font-size="17" font-weight="600" fill="#f0f6fc" font-variant-numeric="tabular-nums">+10%</text>
+<text x="508.0" y="74" font-size="15" font-weight="600" fill="#f0f6fc">Build time<tspan dx="8" font-weight="400" fill="#9198a1" font-size="13">· lower is better</tspan></text>
+<text x="508.0" y="104" font-size="13" fill="#9198a1">Rollup build</text>
+<path d="M508.0,112.0 h241.9 a4,4 0 0 1 4,4 v1.0 a4,4 0 0 1 -4,4 h-241.9 z" fill="#4a525c"/>
+<text x="759.9" y="120.0" font-size="11" fill="#9198a1" font-variant-numeric="tabular-nums">4.52s</text>
+<path d="M508.0,123.0 h172.8 a4,4 0 0 1 4,4 v1.0 a4,4 0 0 1 -4,4 h-172.8 z" fill="#338ced"/>
+<text x="690.8" y="131.0" font-size="11" fill="#f0f6fc" font-variant-numeric="tabular-nums">3.25s</text>
+<text x="928.0" y="127.0" text-anchor="end" font-size="17" font-weight="600" fill="#f0f6fc" font-variant-numeric="tabular-nums">−28%</text>
+<text x="508.0" y="154" font-size="13" fill="#9198a1">Vite build</text>
+<path d="M508.0,162.0 h174.4 a4,4 0 0 1 4,4 v1.0 a4,4 0 0 1 -4,4 h-174.4 z" fill="#4a525c"/>
+<text x="692.4" y="170.0" font-size="11" fill="#9198a1" font-variant-numeric="tabular-nums">3.28s</text>
+<path d="M508.0,173.0 h139.1 a4,4 0 0 1 4,4 v1.0 a4,4 0 0 1 -4,4 h-139.1 z" fill="#338ced"/>
+<text x="657.1" y="181.0" font-size="11" fill="#f0f6fc" font-variant-numeric="tabular-nums">2.63s</text>
+<text x="928.0" y="177.0" text-anchor="end" font-size="17" font-weight="600" fill="#f0f6fc" font-variant-numeric="tabular-nums">−20%</text>
+<text x="508.0" y="204" font-size="13" fill="#9198a1">Rolldown build</text>
+<path d="M508.0,212.0 h166.8 a4,4 0 0 1 4,4 v1.0 a4,4 0 0 1 -4,4 h-166.8 z" fill="#4a525c"/>
+<text x="684.8" y="220.0" font-size="11" fill="#9198a1" font-variant-numeric="tabular-nums">3.14s</text>
+<path d="M508.0,223.0 h137.4 a4,4 0 0 1 4,4 v1.0 a4,4 0 0 1 -4,4 h-137.4 z" fill="#338ced"/>
+<text x="655.4" y="231.0" font-size="11" fill="#f0f6fc" font-variant-numeric="tabular-nums">2.60s</text>
+<text x="928.0" y="227.0" text-anchor="end" font-size="17" font-weight="600" fill="#f0f6fc" font-variant-numeric="tabular-nums">−17%</text>
+<text x="508.0" y="254" font-size="13" fill="#9198a1">Public asset precompression</text>
+<path d="M508.0,262.0 h111.3 a4,4 0 0 1 4,4 v1.0 a4,4 0 0 1 -4,4 h-111.3 z" fill="#4a525c"/>
+<text x="629.3" y="270.0" font-size="11" fill="#9198a1" font-variant-numeric="tabular-nums">2.12s</text>
+<path d="M508.0,273.0 h80.9 a4,4 0 0 1 4,4 v1.0 a4,4 0 0 1 -4,4 h-80.9 z" fill="#338ced"/>
+<text x="598.9" y="281.0" font-size="11" fill="#f0f6fc" font-variant-numeric="tabular-nums">1.56s</text>
+<text x="928.0" y="277.0" text-anchor="end" font-size="17" font-weight="600" fill="#f0f6fc" font-variant-numeric="tabular-nums">−26%</text>
+<text x="32" y="368" font-size="11" fill="#9198a1">node_server on Node 24 · 64 connections · 3 MB JS + 3,000 CSS public assets · median of 3–5 alternating runs</text>
+</svg>
